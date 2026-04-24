@@ -1,0 +1,319 @@
+body{
+    margin: 0%;
+    width: 100%;
+}
+
+#mainContainer{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(1, 0.3fr) repeat(1, 2fr) repeat(1);
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background: url("./assets/images/bg1.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-sizing: border-box;
+}
+
+#headerContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logoAppNameContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+#logoDiv img{
+    width: 80px;
+    height: 80px;
+}
+
+#appNameDiv p{
+    margin: 0%;
+    font-size: xxx-large;
+    font-weight: bolder;
+}
+
+#dateTimeContainer{
+    margin: 0%;
+    padding: 0px 10px 0px 10px;
+}
+
+#dateTimeContainer p{
+    font-size: xx-large;
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#contentContainer{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+#checkWeatherGetRealTimeContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+#checkWeatherGetRealTimeContainer p{
+    margin: 0%;
+}
+
+#checkWeatherDiv{
+    font-size: xx-large;
+}
+
+#getRealTimeDiv{
+    font-size: x-large;
+}
+
+#searchBarSearchButtonContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+#searchBarDiv input{
+    border-radius: 20px;
+    text-align: center;
+    font-size: x-large;
+    outline: none;
+    width: 650px;
+    height: 55px;
+    border: none;
+    padding: 30px;
+    box-shadow: 1px 1px 2px 2px grey;
+}
+
+#searchButtonDiv button{
+    border-radius: 20px;
+    text-align: center;
+    font-size: x-large;
+    width: 150px;
+    height: 55px;
+    border: none;
+    color: white;
+    background-color: #3b82f6;
+}
+
+#loadingGifErrorMsgContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: green;
+}
+
+#locationIconTempDescFeelContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#locationIconTempDescFeelDiv{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+#locationDiv p{
+    margin: 0%;
+    font-weight: bold;
+    font-size: 5em;
+}
+
+#iconTempDiv{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#iconDiv img{
+    width: 400px;
+    height: 350px;
+}
+
+#tempDiv p{
+    margin: 0%;
+    font-weight: bolder;
+    font-size: 8em;
+}
+
+#descDiv{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    color: wheat;
+}
+
+#descDiv p{
+    margin: 0%;
+    font-weight: bold;
+    font-size: larger;
+}
+
+#feelDiv{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+#feelLikeDiv p{
+    margin: 0%;
+    font-size: large;
+}
+
+#feelTempDiv p{
+    margin: 0%;
+    font-weight: bold;
+    font-size: xx-large;
+}
+
+#toggleBarContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#toggleBarDiv{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    border: none;
+    color: gray;
+    box-shadow: 1px 1px 1px 1px grey;
+}
+
+#toggleBarDiv #celsiusBTN{
+    width: 150px;
+    height: 40px;
+    font-size: large;
+    border-radius: 20px 0px 0px 20px;
+    border: none;
+    color: white;
+    background-color: #3b82f6;
+}
+
+#toggleBarDiv #celsiusBTN:hover{
+    color: white;
+    background-color: #3b82f6;
+}
+
+#toggleBarDiv #farenheitBTN{
+    width: 150px;
+    height: 40px;
+    font-size: large;
+    border-radius: 0px 20px 20px 0px;
+    border: none;
+}
+
+#toggleBarDiv #farenheitBTN:hover{
+    color: white;
+    background-color: #3b82f6;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#footerContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-top: 1px solid white;
+}
